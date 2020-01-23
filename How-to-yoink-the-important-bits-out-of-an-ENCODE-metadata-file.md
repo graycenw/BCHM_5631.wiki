@@ -2,7 +2,7 @@ Grab all the FASTQ files for your favorite transcription factor (NRF1) and put t
 ```
 grep -e NRF1 metadata.tsv | grep -e fastq > NRF1.tsv
 ```
-Grab all the important columns for the NRF1 fastq's and put them in a new file (tab separated)
+Grab all the important columns for the NRF1 fastq's and put them in a new file (tab-separated)
 ```
 awk -F '\t' '{print $1, $4, $31, $37, $41, $43, $47}' NRF1.tsv > NRF1_selectcolumns.tsv
 ```
