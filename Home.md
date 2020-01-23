@@ -1,4 +1,4 @@
-# Welcome to the BCHM_5631 wiki!
+# I'm trying to learn how to use this stuff
 ```
 This should be in a box???
 ```
