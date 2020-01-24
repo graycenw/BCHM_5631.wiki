@@ -9,7 +9,7 @@ awk -F '\t' '{print $1, $4, $31, $37, $41, $43, $47}' NRF1.tsv > NRF1_selectcolu
 ```
 Make a tab-separated file with just the urls (column 43) for NRF1 FASTQs
 ```
-awk -F '\t' '{print $43}' NRF1_selectcolumns.tsv > NRF1_url.tsv
+awk -F '\t' '{print $43}' NRF1.tsv > NRF1_url.tsv
 ```
 Check that you did an okay job
 ```
