@@ -1,3 +1,4 @@
+## Instructions for yoinking
 Grab all the FASTQ files for your favorite transcription factor (NRF1) and put them in a new file
 ```
 grep -e NRF1 metadata.tsv | grep -e fastq > NRF1.tsv
